@@ -57,6 +57,7 @@
         "modules": [
             "custom/gear",
             "custom/lock",
+            "custom/sleep",
             "custom/logoff",
             "custom/reboot",
             "custom/shutdown"
@@ -268,6 +269,11 @@
     "custom/lock": {
         "format": "",
         "on-click": "hyprlock",
+        "tooltip": false
+    },
+    "custom/sleep": {
+        "format": "",
+        "on-click": "systemctl suspend",
         "tooltip": false
     },
     "custom/logoff": {
